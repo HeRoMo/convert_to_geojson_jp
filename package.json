@@ -42,7 +42,7 @@
     "@types/unzipper": "0.10.11",
     "babel-loader": "10.1.1",
     "copy-webpack-plugin": "13.0.1",
-    "css-loader": "7.1.4",
+    "css-loader": "7.1.5",
     "eslint": "9.39.4",
     "eslint-config-airbnb-base": "15.0.0",
     "eslint-import-resolver-typescript": "^4.4.4",
